@@ -1,7 +1,7 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.ulebule/clipgrab",
-  "description": "Save the system clipboard image to a file (PNG or JPG), for AI agents that can read image files but not the clipboard.",
+  "description": "Save the system clipboard image to a PNG or JPG file for AI agents.",
   "title": "ClipGrab",
   "repository": {
     "url": "https://github.com/ulebule/ClipGrab",
