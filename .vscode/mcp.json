@@ -1,0 +1,9 @@
+{
+  "servers": {
+    "clipgrab": {
+      "command": "/Users/alesorel/Source/Eaglesoft/ClipGrab/.venv/bin/python",
+      "args": ["/Users/alesorel/Source/Eaglesoft/ClipGrab/mcp_server.py"],
+      "cwd": "${workspaceFolder}"
+    }
+  }
+}

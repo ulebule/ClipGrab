@@ -1,0 +1,15 @@
+# Python virtual environment
+.venv/
+venv/
+
+# Byte-compiled / cache
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Clipboard captures
+clipboard-*.png
+clipboard-*.jpg
+
+# OS / editor cruft
+.DS_Store
