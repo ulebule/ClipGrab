@@ -41,7 +41,29 @@ python3 -m venv .venv
 ./.venv/bin/python mcp_server.py
 ```
 
-## VS Code configuration
+## Install as a VS Code extension
+
+ClipGrab ships as a VS Code extension that registers the MCP server
+automatically — it then appears under **Extensions view → MCP Servers** and
+starts on demand. On first use the extension creates its own Python virtual
+environment and installs the dependencies, so you only need Python 3.10+ on your
+`PATH` (configurable via the `clipgrab.pythonPath` setting).
+
+Develop / try it:
+
+1. Open this folder in VS Code and press `F5` to launch the Extension
+   Development Host.
+2. In that window, open Chat (agent mode); the `ClipGrab` MCP server and its
+   `save_clipboard_image` tool are available.
+
+Package a `.vsix` for sharing:
+
+```bash
+npm install -g @vscode/vsce
+vsce package
+```
+
+## VS Code configuration (without the extension)
 
 A ready-to-use config lives in `.vscode/mcp.json`:
 

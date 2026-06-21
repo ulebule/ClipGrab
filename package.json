@@ -1,0 +1,49 @@
+{
+  "name": "clipgrab",
+  "displayName": "ClipGrab",
+  "description": "Save the system clipboard image to a file via an MCP server, for AI agents that can read image files but not the clipboard.",
+  "version": "0.1.0",
+  "publisher": "alesorel",
+  "license": "MIT",
+  "engines": {
+    "vscode": "^1.101.0"
+  },
+  "categories": [
+    "AI",
+    "Chat",
+    "Other"
+  ],
+  "keywords": [
+    "mcp",
+    "clipboard",
+    "image",
+    "screenshot",
+    "agent"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/alesorel/clipgrab.git"
+  },
+  "main": "./extension.js",
+  "activationEvents": [
+    "onMcpServerDefinitionProvider:clipgrab"
+  ],
+  "contributes": {
+    "mcpServerDefinitionProviders": [
+      {
+        "id": "clipgrab",
+        "label": "ClipGrab"
+      }
+    ],
+    "configuration": {
+      "title": "ClipGrab",
+      "properties": {
+        "clipgrab.pythonPath": {
+          "type": "string",
+          "default": "python3",
+          "description": "Path to the base Python 3 interpreter used to create the ClipGrab virtual environment. Must be Python 3.10 or newer."
+        }
+      }
+    }
+  }
+}
