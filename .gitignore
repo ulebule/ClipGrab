@@ -7,6 +7,10 @@ __pycache__/
 *.py[cod]
 *.egg-info/
 
+# Build artifacts
+dist/
+build/
+
 # Clipboard captures
 clipboard-*.png
 clipboard-*.jpg

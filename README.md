@@ -1,5 +1,7 @@
 # ClipGrab
 
+mcp-name: io.github.ulebule/clipgrab
+
 An **MCP server** that saves the image currently on the system clipboard to a
 file (PNG or JPG).
 
@@ -18,7 +20,22 @@ the agent runs from.
 - Python packages (see `requirements.txt`): `Pillow`, `mcp[cli]`
 - Linux only: `wl-clipboard` (`wl-paste`) or `xclip` for the clipboard fallback.
 
-## Setup
+## Install from PyPI
+
+Run directly with [uv](https://docs.astral.sh/uv/) (no install step):
+
+```bash
+uvx clipgrab-mcp
+```
+
+Or install with pip:
+
+```bash
+pip install clipgrab-mcp
+clipgrab-mcp
+```
+
+## Setup from source
 
 ```bash
 python3 -m venv .venv
@@ -81,6 +98,25 @@ A ready-to-use config lives in `.vscode/mcp.json`:
 
 Then open `.vscode/mcp.json` and start the `clipgrab` server (or use the Command
 Palette → "MCP: List Servers").
+
+## Use with an MCP client
+
+Point any MCP client at the published PyPI package over stdio:
+
+```jsonc
+{
+  "servers": {
+    "clipgrab": {
+      "command": "uvx",
+      "args": ["clipgrab-mcp"]
+    }
+  }
+}
+```
+
+ClipGrab is described for registries by [`server.json`](server.json) and is
+published to the [official MCP registry](https://github.com/modelcontextprotocol/registry)
+under the name `io.github.ulebule/clipgrab`.
 
 ## Technical notes
 

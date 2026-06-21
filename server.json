@@ -1,0 +1,23 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.ulebule/clipgrab",
+  "description": "Save the system clipboard image to a file (PNG or JPG), for AI agents that can read image files but not the clipboard.",
+  "title": "ClipGrab",
+  "repository": {
+    "url": "https://github.com/ulebule/ClipGrab",
+    "source": "github"
+  },
+  "version": "0.1.0",
+  "packages": [
+    {
+      "registryType": "pypi",
+      "registryBaseUrl": "https://pypi.org",
+      "identifier": "clipgrab-mcp",
+      "version": "0.1.0",
+      "runtimeHint": "uvx",
+      "transport": {
+        "type": "stdio"
+      }
+    }
+  ]
+}
